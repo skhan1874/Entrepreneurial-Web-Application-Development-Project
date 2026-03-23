@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Search</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/prototype/1.7.3.0/prototype.js"></script>
+    <script type="text/javascript" src="search.js"></script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="submit.php">Submit Recipes</a></li>
+            <liv> <a href= "gethint.php"></a> </liv>
+        </ul>
+    </nav>
+    <form action="search_recipes.php" method="POST" onsubmit="return formValidation();">
+        <label for="search">Search for Recipes:</label>
+        <input type="text" id="search" name="q" placeholder="Search for recipes...">
+        <div id="txtHint"></div> <!-- Change input to div for suggestions -->
+
+        <label for="ingredients">Search by Ingredients:</label>
+        <input type="text" id="ingredients" name="ingredients" placeholder="Enter ingredients...">
+
+        <label for="description">Search by Description:</label>
+        <input type="text" id="description" name="description" placeholder="Enter description...">
+
+        <label for="cooking_steps">Search by Cooking Steps:</label>
+        <input type="text" id="cooking_steps" name="cooking_steps" placeholder="Enter cooking steps...">
+
+        <input type="submit" value="Search" id="submit">
+    </form>
+</body>
+</html>

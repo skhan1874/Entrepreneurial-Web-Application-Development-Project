@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/prototype/1.7.3.0/prototype.js"></script>
+    <script src="validateSignUp.js"></script>
+    <link rel="shortcut icon" href="#">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="recipesearch.html">Discover Recipes</a></li>
+            <li><a href="submit.php">Submit Recipes</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>Create Account</h2>
+        <form id="profileForm" action="signup.php" method="post">
+            <table>
+                <tr>
+                    <td><input type="text" id="username" name="username" placeholder="Username" required></td>
+                    <td><span id="status"></span></td>
+                </tr>
+                <tr>
+                    <td><input type="email" id="email" name="email" placeholder="Email" required></td>
+                </tr>
+                <tr>
+                    <td><input type="password" id="password" name="password" placeholder="Password" required></td>
+                </tr>
+            </table>
+            <input type="submit" value="Create Account">
+            <a href="login.html" class="form-link">Already have an account? Login here</a>
+        </form>
+    </div>
+</body>
+</html>
